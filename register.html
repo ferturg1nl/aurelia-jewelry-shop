@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#13261f">
+  <meta name="description" content="Регистрация в клубе AURÉLIA — ранний доступ к коллекциям, приглашения на закрытые показы и подарок к первому заказу.">
+  <title>Регистрация — AURÉLIA</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2313261f'/%3E%3Cpath d='M16 5c1.1 5.8 4.2 8.9 10 10-5.8 1.1-8.9 4.2-10 10-1.1-5.8-4.2-8.9-10-10 5.8-1.1 8.9-4.2 10-10Z' fill='%23c49a56'/%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/Manrope-Variable.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/fonts/CormorantGaramond-Variable.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="site-header site-header--simple">
+    <div class="container header__inner">
+      <a class="brand" href="index.html" aria-label="AURÉLIA — на главную">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.5c1.35 7.5 6.1 12.15 13.5 13.5-7.4 1.35-12.15 6-13.5 13.5C14.65 22 9.9 17.35 2.5 16 9.9 14.65 14.65 9.9 16 2.5Z" fill="currentColor"/><circle cx="25.2" cy="6.8" r="1.5" fill="currentColor" opacity=".7"/></svg>
+        <span class="brand__text"><span class="brand__name">AURÉLIA</span><span class="brand__sub">jewellery house</span></span>
+      </a>
+      <a class="back-link" href="index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+        Вернуться в магазин
+      </a>
+    </div>
+  </header>
+
+  <main class="auth" id="main">
+    <div class="container">
+      <div class="auth__grid">
+        <aside class="auth__visual" aria-label="Преимущества клуба AURÉLIA">
+          <img src="images/hero.jpg" alt="Модель в многослойном золотом колье AURÉLIA" width="1184" height="880" fetchpriority="high" decoding="async">
+          <a class="brand" href="index.html" aria-label="AURÉLIA — на главную">
+            <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.5c1.35 7.5 6.1 12.15 13.5 13.5-7.4 1.35-12.15 6-13.5 13.5C14.65 22 9.9 17.35 2.5 16 9.9 14.65 14.65 9.9 16 2.5Z" fill="currentColor"/><circle cx="25.2" cy="6.8" r="1.5" fill="currentColor" opacity=".7"/></svg>
+            <span class="brand__text"><span class="brand__name">AURÉLIA</span><span class="brand__sub">jewellery house</span></span>
+          </a>
+          <div>
+            <p class="eyebrow eyebrow--light">Клуб AURÉLIA</p>
+            <p class="auth__quote">Украшения, которые говорят <em>о вас</em></p>
+            <ul class="auth__perks">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4L19 6.5"/></svg>
+                <span>Ранний доступ к новым коллекциям</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4L19 6.5"/></svg>
+                <span>Приглашения на закрытые показы</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4L19 6.5"/></svg>
+                <span>Подарок к первому заказу</span>
+              </li>
+            </ul>
+          </div>
+        </aside>
+
+        <div class="auth__panel">
+          <p class="eyebrow">Личный кабинет</p>
+          <h1>Добро пожаловать <em>в клуб</em></h1>
+          <p class="auth__lead">Создайте аккаунт, чтобы сохранять избранное, следить за статусом заказов и первыми узнавать о новых украшениях.</p>
+
+          <input type="radio" name="auth-tab" id="tab-register" class="sr-only" checked>
+          <input type="radio" name="auth-tab" id="tab-login" class="sr-only">
+
+          <div class="auth-card">
+            <div class="auth-tabs" role="group" aria-label="Регистрация или вход">
+              <label for="tab-register">Регистрация</label>
+              <label for="tab-login">Вход</label>
+            </div>
+
+            <form class="auth-form auth-form--register" id="reg-form" action="register.html#success" method="get">
+              <div class="field">
+                <label for="reg-name">Имя и фамилия</label>
+                <input type="text" id="reg-name" placeholder="Анна Соколова" autocomplete="name" minlength="2" required>
+              </div>
+              <div class="form-row">
+                <div class="field">
+                  <label for="reg-email">Email</label>
+                  <input type="email" id="reg-email" placeholder="anna@example.com" autocomplete="email" required>
+                </div>
+                <div class="field">
+                  <label for="reg-phone">Телефон</label>
+                  <input type="tel" id="reg-phone" placeholder="+7 (900) 000-00-00" autocomplete="tel" pattern="[0-9+()\- ]{10,18}" required>
+                </div>
+              </div>
+              <div class="field">
+                <label for="reg-password">Пароль</label>
+                <input type="password" id="reg-password" placeholder="Не менее 8 символов" autocomplete="new-password" minlength="8" required>
+                <span class="field__hint">Используйте буквы и цифры — минимум 8 символов.</span>
+              </div>
+              <label class="form-consent" for="reg-consent">
+                <input type="checkbox" id="reg-consent" required>
+                <span>Я согласен(на) на обработку персональных данных и хочу получать письма о коллекциях AURÉLIA.</span>
+              </label>
+              <button class="btn btn--gold btn--large auth-submit" type="submit">
+                Создать аккаунт
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </form>
+
+            <form class="auth-form auth-form--login" id="login-form" action="register.html#login-success" method="get">
+              <div class="field">
+                <label for="login-email">Email</label>
+                <input type="email" id="login-email" placeholder="anna@example.com" autocomplete="email" required>
+              </div>
+              <div class="field">
+                <label for="login-password">Пароль</label>
+                <input type="password" id="login-password" placeholder="Ваш пароль" autocomplete="current-password" minlength="8" required>
+              </div>
+              <label class="form-consent" for="login-remember">
+                <input type="checkbox" id="login-remember">
+                <span>Запомнить меня на этом устройстве</span>
+              </label>
+              <button class="btn btn--gold btn--large auth-submit" type="submit">
+                Войти
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </form>
+
+            <p class="auth-alt">Регистрация занимает меньше минуты. Участники клуба первыми видят новые коллекции и специальные предложения.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer site-footer--compact">
+    <div class="container footer__bottom">
+      <p>© 2026 AURÉLIA. Ювелирный дом.</p>
+      <p>Москва · Столешников пер., 9</p>
+      <a href="index.html">На главную</a>
+    </div>
+  </footer>
+
+  <!-- Registration success -->
+  <div class="success-modal" id="success" role="dialog" aria-modal="true" aria-labelledby="success-title">
+    <a class="modal__backdrop" href="register.html" aria-label="Закрыть уведомление"></a>
+    <div class="success-card">
+      <div class="success-card__icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4L19 6.5"/></svg>
+      </div>
+      <p class="eyebrow">Добро пожаловать</p>
+      <h2 id="success-title">Вы в клубе <em>AURÉLIA</em></h2>
+      <p>Спасибо! Форма заполнена верно. Это учебная версия сайта на HTML и CSS: данные не отправляются на сервер и не сохраняются.</p>
+      <div class="success-card__actions">
+        <a class="btn btn--gold" href="index.html">Вернуться в магазин
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Login notice -->
+  <div class="success-modal" id="login-success" role="dialog" aria-modal="true" aria-labelledby="login-success-title">
+    <a class="modal__backdrop" href="register.html" aria-label="Закрыть уведомление"></a>
+    <div class="success-card">
+      <div class="success-card__icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 8h13l1.2 12.5H4.3L5.5 8Z"/><path d="M9 9V6.5a3 3 0 0 1 6 0V9"/></svg>
+      </div>
+      <p class="eyebrow">Личный кабинет</p>
+      <h2 id="login-success-title">Вход почти <em>готов</em></h2>
+      <p>Форма проверена. Это учебная версия сайта на HTML и CSS: без сервера вход в личный кабинет пока недоступен.</p>
+      <div class="success-card__actions">
+        <a class="btn btn--gold" href="index.html">Вернуться в магазин
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
