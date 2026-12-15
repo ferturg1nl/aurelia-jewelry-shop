@@ -1,45 +1,45 @@
-# AURÉLIA — ювелирный онлайн-магазин
+# AURÉLIA — Fine Jewellery Online Shop
 
-Учебный проект витрины ювелирного дома. Сайт сделан **только на HTML и CSS**: без JavaScript, сборщиков и серверной части.
+A learning project: a storefront for a fine jewellery house. The site is built with **HTML and CSS only** — no JavaScript, no build tools and no backend.
 
-## Страницы и файлы
+## Pages and files
 
-| Файл | Что делает |
+| File | What it does |
 | --- | --- |
-| `index.html` | Главная страница: обложка, коллекции, каталог из 18 украшений, подбор по настроению, о доме, отзывы, FAQ, корзина, избранное и быстрый просмотр. |
-| `register.html` | Страница регистрации и входа с переключением вкладок и проверкой полей. |
-| `css/style.css` | Все стили, адаптивность и анимации. |
-| `assets/fonts/` | Локальные шрифты Manrope и Cormorant Garamond. |
-| `images/` | Обложка, фото мастерской и 18 фотографий украшений. |
+| `index.html` | Home page: hero, collections, a catalogue of 18 jewellery pieces, mood finder, about the house, reviews, FAQ, cart, favourites and quick view. |
+| `register.html` | Sign-up and sign-in page with tab switching and form validation. |
+| `css/style.css` | All styles, responsive layout and animations. |
+| `assets/fonts/` | Local Manrope and Cormorant Garamond fonts. |
+| `images/` | Cover, atelier photo and 18 product photos. |
 
-## Возможности
+## Features
 
-- Каталог из 18 украшений: кольца, серьги, колье, браслеты.
-- Фильтр по категориям на CSS-радиокнопках.
-- Избранное: сердечко на карточке, счётчик и боковая панель.
-- Корзина: добавление и удаление товаров, счётчик в шапке.
-- Быстрый просмотр каждого украшения в модальном окне.
-- Подбор украшения по настроению (4 варианта).
-- Мобильное меню, которое закрывается после перехода по ссылке.
-- Форма регистрации и входа с переключением вкладок.
-- Адаптивная вёрстка для компьютера, планшета и телефона.
+- A catalogue of 18 pieces: rings, earrings, necklaces and bracelets.
+- Category filter built with CSS radio buttons.
+- Favourites: a heart on each card, a counter and a side panel.
+- Cart: add and remove items, with a counter in the header.
+- Quick view for every piece in a modal window.
+- Mood finder with four options.
+- Mobile menu that closes after a link is selected.
+- Sign-up and sign-in forms with tab switching.
+- Responsive layout for desktop, tablet and mobile.
 
-## Как открыть
+## How to open
 
-Откройте `index.html` в браузере или запустите локальный сервер:
+Open `index.html` in a browser, or start a local server:
 
 ```bash
 python3 -m http.server 3000
 ```
 
-Затем откройте `http://localhost:3000`.
+Then open `http://localhost:3000`.
 
-## Важно
+## Good to know
 
-- Корзина, избранное и фильтр работают на CSS и не сохраняются после перезагрузки страницы.
-- Форма регистрации проверяет поля и показывает окно успеха, но **не отправляет данные**: для сохранения аккаунта нужен сервер.
-- В проекте нет JavaScript и базы данных — по условию задания использованы только HTML и CSS.
+- The cart, favourites and filter are powered by CSS. They reset when the page reloads.
+- The sign-up form checks the fields and shows a success window, but **does not send data**. Saving an account needs a server.
+- There is no JavaScript or database in this project: it uses HTML and CSS only.
 
-## Автор
+## Author
 
 Student code: ____________
