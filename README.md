@@ -40,6 +40,18 @@ Then open `http://localhost:3000`.
 - The sign-up form checks the fields and shows a success window, but **does not send data**. Saving an account needs a server.
 - There is no JavaScript or database in this project: it uses HTML and CSS only.
 
+## Coursework diagrams
+
+These files are for the course assignment and are not used by the website.
+
+- `images/diagram.png` — system diagram (Frontend, Backend, Database) made in Excalidraw.
+- `images/database.png` — database diagram (`products`, `users`, `orders`) made in dbdiagram.io.
+- `diagram.excalidraw` — the Excalidraw source file for the system diagram.
+
+![System diagram](images/diagram.png)
+
+![Database diagram](images/database.png)
+
 ## Author
 
 Student code: ____________
