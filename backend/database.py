@@ -42,18 +42,58 @@ def init_db():
     )
     conn.commit()
 
-    # Add a few sample products if the table is empty.
+    # Add all 18 products from the site catalogue if the table is empty.
     count = conn.execute("SELECT COUNT(*) FROM products").fetchone()[0]
     if count == 0:
         sample_products = [
-            ("Silver Ring", 45.00, "ring"),
-            ("Gold Earrings", 120.00, "earring"),
-            ("Pearl Necklace", 200.00, "necklace"),
-            ("Diamond Bracelet", 350.00, "bracelet"),
+            ("Emerald Garden", 74900.00, "ring"),
+            ("Rose Chain", 38500.00, "ring"),
+            ("Sapphire Night", 86000.00, "ring"),
+            ("Eternity", 61400.00, "ring"),
+            ("Monolith", 54000.00, "ring"),
+            ("Pearl Dawn", 42300.00, "earring"),
+            ("Ray of Light", 47900.00, "earring"),
+            ("Golden Arc", 33800.00, "earring"),
+            ("Northern Lights", 68500.00, "earring"),
+            ("Forest Whisper", 79900.00, "earring"),
+            ("Crystal Drop", 58900.00, "necklace"),
+            ("Pearl Strand", 49500.00, "necklace"),
+            ("Moonstone", 44200.00, "necklace"),
+            ("Scarlet Note", 72000.00, "necklace"),
+            ("Pearl Frost", 35900.00, "bracelet"),
+            ("Spiral", 89000.00, "bracelet"),
+            ("Link", 96000.00, "bracelet"),
+            ("Polaris", 112000.00, "bracelet"),
         ]
         conn.executemany(
             "INSERT INTO products (name, price, category) VALUES (?, ?, ?)",
             sample_products,
+        )
+        conn.commit()
+
+    # Add a few sample users if the table is empty.
+    count = conn.execute("SELECT COUNT(*) FROM users").fetchone()[0]
+    if count == 0:
+        sample_users = [
+            ("Anna Petrova", "anna@example.com"),
+            ("Ivan Smirnov", "ivan@example.com"),
+        ]
+        conn.executemany(
+            "INSERT INTO users (name, email) VALUES (?, ?)", sample_users
+        )
+        conn.commit()
+
+    # Add sample orders if the table is empty.
+    count = conn.execute("SELECT COUNT(*) FROM orders").fetchone()[0]
+    if count == 0:
+        sample_orders = [
+            (1, 1, 1),   # Anna bought Emerald Garden
+            (1, 11, 1),  # Anna bought Crystal Drop
+            (2, 6, 2),   # Ivan bought 2 Pearl Dawn
+        ]
+        conn.executemany(
+            "INSERT INTO orders (user_id, product_id, quantity) VALUES (?, ?, ?)",
+            sample_orders,
         )
         conn.commit()
 
