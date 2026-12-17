@@ -52,6 +52,25 @@ These files are for the course assignment and are not used by the website.
 
 ![Database diagram](images/database.png)
 
+## Backend (Python, planned)
+
+The site above is only the frontend. The backend is a small Python program in `backend/`. It is not live on GitHub Pages, because GitHub Pages serves only static files. To run it, install Flask and start the server:
+
+```bash
+pip install -r backend/requirements.txt
+python backend/server.py
+```
+
+The backend uses SQLite (`aurelia.db`) and the three tables from the database diagram: `products`, `users` and `orders`. It exposes these routes:
+
+- `GET /products` — list all products.
+- `GET /products/<id>` — one product.
+- `POST /register` — create a user.
+- `POST /orders` — create an order (who, what, how many).
+- `GET /orders/<user_id>` — orders for one user.
+
+The SQL schema is in `backend/schema.sql`.
+
 ## Author
 
 Student code: ____________
